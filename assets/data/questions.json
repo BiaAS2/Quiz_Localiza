@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quando o candidato apresenta um problema psicológico que está temporariamente controlado, ele deve ser considerado:",
+      "options": [
+        { "id": "a", "name": "Inapto", "isCorrect": false },
+        { "id": "b", "name": "Inapto temporário", "isCorrect": false },
+        { "id": "c", "name": "Apto, mas com validade reduzida", "isCorrect": true },
+        { "id": "d", "name": "Apto sem qualquer restrição", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "O sistema de trânsito é composto por quais subsistemas principais?",
+      "options": [
+        { "id": "a", "name": "A via, as pessoas e o veículo", "isCorrect": true },
+        { "id": "b", "name": "As leis, os semáforos e as rodovias", "isCorrect": false },
+        { "id": "c", "name": "Os órgãos de fiscalização, os pedestres e o transporte público", "isCorrect": false },
+        { "id": "d", "name": "A sinalização, o motorista e o clima", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Em que século mostrou-se a necessidade de criar leis de trânsito?",
+      "options": [
+        { "id": "a", "name": "XXI (21)", "isCorrect": false },
+        { "id": "b", "name": "XVII (17)", "isCorrect": false },
+        { "id": "c", "name": "XIX (19)", "isCorrect": false },
+        { "id": "d", "name": "XX (20)", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Qual das áreas abaixo tem maior influência na compreensão das Interfaces da Psicologia do Trânsito?",
+      "options": [
+        { "id": "a", "name": "Engenharia civil", "isCorrect": false },
+        { "id": "b", "name": "Sociologia urbana", "isCorrect": true },
+        { "id": "c", "name": "Medicina esportiva", "isCorrect": false },
+        { "id": "d", "name": "Antropologia cultural", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "A Psicologia do Trânsito contribui para a segurança viária ao:",
+      "options": [
+        { "id": "a", "name": "Fiscalizar e punir infrações.", "isCorrect": false },
+        { "id": "b", "name": "Desenvolver tecnologias veiculares.", "isCorrect": false },
+        { "id": "c", "name": "Estudar o comportamento humano no trânsito para prevenir acidentes.", "isCorrect": true },
+        { "id": "d", "name": "Aplicar testes para habilitação.", "isCorrect": false }
+      ]
+    }
+  ]
+}

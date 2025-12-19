@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="./assets/CSS/style.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <h1>Quiz</h1>
+  <h2>Comportamento humano e segurança no trânsito</h2>
+
+  <div class="quiz-container">
+
+  <div class="progress">
+    <span id="progress-text">Pergunta 1 de 5</span>
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="quiz__questions"></div>
+    <div class="quiz__options"></div>
+
+    <button id="next-btn" style="display: none;">
+      Próxima pergunta
+    </button>
+
+    <button id="retry-btn" type="button" onclick="resetQuiz()" style="display: none;">
+      Jogar novamente
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="./assets/JS/script.js"></script>
+</body>
+</html>
